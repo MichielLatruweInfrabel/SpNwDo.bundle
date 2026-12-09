@@ -24,11 +24,7 @@
  
 	<Components>
 
-					<ComponentEntry
-		AppName="CadStandard"
-		AppDescription="CadStandard"
-		ModuleName="./Contents/Plugin/CadStandard.dll"
-		/>
+
 	
 		<ComponentEntry
 			AppName="Cat2NB"
@@ -42,11 +38,7 @@
 			ModuleName="./Contents/Plugin/Cat2VerzekerdeVoeding.dll"
 		/>
 
-		<ComponentEntry
-			AppName="CmdTools"
-			Version="1.0.0"
-			ModuleName="./Contents/Plugin/CmdTools.dll"
-		/>
+
 
 		<ComponentEntry
 			AppName="CreateVk"
@@ -67,31 +59,11 @@
 		/>
 
 		<ComponentEntry
-			AppName="PlotPdf"
-			Version="1.0.0"
-			ModuleName="./Contents/Plugin/PlotPdf.dll"
-		/>
-
-		<ComponentEntry
 			AppName="SimisW"
 			Version="1.0.0"
 			ModuleName="./Contents/Plugin/SimisW.dll"
 		/>
 
-		<ComponentEntry
-			AppName="ToolPalette"
-			Version="1.0.0"
-			ModuleName="./Contents/Plugin/ToolPalette.dll"
-		/>
-		
-		<ComponentEntry
-			AppName="InfrabelSettings"
-			Version="1.0.0"
-			ModuleName="./Contents/Lisp/InfrabelSettings.lsp"
-		/>
-		
-		
-	
 	</Components>
   
 </ApplicationPackage>
